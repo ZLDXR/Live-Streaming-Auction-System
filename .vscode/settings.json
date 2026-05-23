@@ -1,0 +1,10 @@
+{
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "yaml.schemas": {
+        "https://www.schemastore.org/enonic-xp-application-8.0.0-B4.json": [
+            "file:///d%3A/Project_Python/Live-Streaming-Auction-System/backend/src/main/resources/application.yml"
+        ],
+        "https://raw.githubusercontent.com/ansible/ansible-lint/main/src/ansiblelint/schemas/ansible.json#/$defs/playbook": "file:///d%3A/Project_Python/Live-Streaming-Auction-System/backend/src/main/resources/application.yaml"
+    },
+    "java.compile.nullAnalysis.mode": "automatic"
+}
